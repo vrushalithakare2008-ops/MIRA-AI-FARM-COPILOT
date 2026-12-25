@@ -117,6 +117,31 @@ With MIRA, we want to explore how affordable robotics, IoT, and AI can work toge
 
 **MIRA is a work in progress, and this is just the beginning.** 🌱
 
+## 📱 Application Screenshots
+
+### Home Dashboard
+![Home Light](images/home-light.png)
+![Home Dark](images/home-dark.png.jpeg)
+
+### Farm Dashboard
+![Farm Dashboard](images/farm-dashboard.png.jpg)
+![Farm Health](images/farm-health.png.jpg)
+![Sensor History](images/sensor-history.png.jpg)
+
+### Robot Control
+![Robot Control](images/robot-control.png.jpg)
+![Autonomous Mode](images/autonomous-mode.png.jpg)
+
+### AI Assistant
+![AI Assistant](images/ai-assistant.png.jpg)
+
+### Farm Finance
+![Farm Finance](images/farm-finance.png.jpg)
+![Transaction History](images/transaction-history.png.jpg)
+
+### App Menu
+![App Menu](images/app-menu.png.jpg)
+
 ---
 
 **Project Maintainer:** Vrushali Thakare
